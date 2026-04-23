@@ -1,2 +1,2 @@
 # OSINT-web-scaraper
-OSINT tools to collect data
+OSINT tools to collect data on the internet
